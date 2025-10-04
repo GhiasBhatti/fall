@@ -1,0 +1,11 @@
+/*
+Theme Name: Fallimo Ultimate Theme
+Description: Minimal theme for 100% Elementor editing - Everything is Elementor widgets
+Version: 4.0.0
+Author: Fallimo
+*/
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #000; color: #fff; line-height: 1.6; }
+a { color: #D14C79; text-decoration: none; }
+a:hover { color: #fcfa7e; }
